@@ -13,6 +13,6 @@ This is a simple AWWS cloud project that demonstrates how to host a static Websi
 7. Access website through an S3 website endpoint. 
 
 ## Project Architecture 
-![project architecture](screenshots%20and%20diagrams%20/S3_static_architectiure.png)
+
 
 ## Expected Outcome 
