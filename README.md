@@ -40,6 +40,14 @@ Select "Bucket owner preferred" below Object ownership
 Check the box that says “I acknowledge that the current settings might result in this bucket and the objects within becoming public.”
 * For bucket versioning, choose Enable. 
 ![Alt text](screenshots%20and%20diagrams%20/bucket_versioning%20.png)
-*Finally Click "Create Bucket". ![Alt text](screenshots%20and%20diagrams%20/s3%20bucket%20created%20.png)
+* Finally Click "Create Bucket". ![Alt text](screenshots%20and%20diagrams%20/s3%20bucket%20created%20.png)
 
 ## 3. Upload Website Files to S3 bucket. 
+* In the bucket section, choose the name of your new S3 bucket. 
+* Under the object tab. 
+* Choose **Upload**.
+* Choose **Add files**.
+* Select website files you want to upload (html.css and styles.css)
+* Select **Upload** in the AWS console to upload files. 
+![Alt text](screenshots%20and%20diagrams%20/upload%20files%20to%20s3.png)
+* After a successful upload, you will get a notification. Click **close**. 
